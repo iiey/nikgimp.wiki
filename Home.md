@@ -3,4 +3,4 @@
 Welcome to the nikgimp wiki!
 
 ### Pages
-- [Installation](https://github.com/iiey/nikgimp/wiki/Installation)
+- [Install](https://github.com/iiey/nikgimp/wiki/install)
