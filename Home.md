@@ -4,6 +4,7 @@ Welcome to the nikgimp wiki!
 
 ### Pages
 - [Install](https://github.com/iiey/nikgimp/wiki/install)
+- [Demo](https://github.com/iiey/nikgimp/wiki/Demo)
 
 ### References
 - [Release notes](https://github.com/iiey/nikgimp/blob/main/CHANGELOG.md)
