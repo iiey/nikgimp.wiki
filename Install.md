@@ -55,7 +55,9 @@ chmod +x PATH_TO/nikplugin.py
 
 # linux (drafted)
 ## ubuntu-24.04 + wine
-### install wine
+
+- **install wine**
+
 ```sh
 # update package repositories
 sudo apt update && sudo apt upgrade -y
@@ -73,8 +75,8 @@ sudo apt install --install-recommends winehq-stable -y
 wine --version
 ```
 
-### install nik-collection
-- Download `.exe` installation from the [README.md](https://github.com/iiey/nikgimp#compatibility) link
+- **install nik-collection**
+    - Download `.exe` installation from the [README.md](https://github.com/iiey/nikgimp#compatibility) link
 ```sh
 # go to download location
 wine nikcollection-1.2.11.exe
@@ -82,8 +84,8 @@ wine nikcollection-1.2.11.exe
 ls -l ~/.wine/drive_c/Program\ Files/Google/Nik\ Collection/
 ```
 
-### install plugin
-Default plugin folder location: `~/.config/GIMP/3.0/plug-ins/`
+- **install plugin**
+    - Default plugin folder location: `~/.config/GIMP/3.0/plug-ins/`
 ```sh
 # create plugin parent folder
 mkdir -p ~/.config/GIMP/3.0/plugins/nikplugin
@@ -92,11 +94,11 @@ chmod +x nikplugin.py
 mv nikplugin.py ~/.config/GIMP/3.0/plugins/nikplugin/
 ```
 
-### usage
-- There is no issue with the plugin script for finding nik filter programs
-- According to own experience, most of the nik collection 1.2.11 crash, only the following are working with the above installation:
-    - *Dfine 2*
-    - *Sharpener Pro 3*
-    - *Viveza 2*
+- **usage**
+    - There is no issue with the plugin script for finding nik filter programs
+    - According to own experience, most of the nik collection 1.2.11 crash, only the following are working with the above installation:
+        - *Dfine 2*
+        - *Sharpener Pro 3*
+        - *Viveza 2*
 
 **NOTE**: if you know any instructions with wine for the update-to-date linux distros and have already tested out that it works completely, feel we to open [discussions](https://github.com/iiey/nikgimp/discussions) or report an [issue](https://github.com/iiey/nikgimp/issues) so that we can improve it for the community!
